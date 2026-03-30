@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Background: warm cream white */
+    --background: 0.985 0.008 88;
+    --foreground: 0.22 0.03 55;
+    /* Card: slightly warm white */
+    --card: 1 0.004 85;
+    --card-foreground: 0.22 0.03 55;
+    --popover: 1 0.004 85;
+    --popover-foreground: 0.22 0.03 55;
+    /* Primary: sunny yellow */
+    --primary: 0.855 0.187 86;
+    --primary-foreground: 0.22 0.03 55;
+    /* Secondary: deep ochre */
+    --secondary: 0.652 0.158 60;
+    --secondary-foreground: 0.985 0.008 88;
+    /* Muted: soft warm gray */
+    --muted: 0.96 0.012 88;
+    --muted-foreground: 0.55 0.04 70;
+    /* Accent: warm orange */
+    --accent: 0.706 0.183 47;
+    --accent-foreground: 0.985 0.008 88;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.9 0.02 80;
+    --input: 0.92 0.015 82;
+    --ring: 0.855 0.187 86;
+    --chart-1: 0.855 0.187 86;
+    --chart-2: 0.652 0.158 60;
+    --chart-3: 0.706 0.183 47;
+    --chart-4: 0.75 0.12 120;
+    --chart-5: 0.6 0.15 200;
+    --sidebar: 0.97 0.01 85;
+    --sidebar-foreground: 0.22 0.03 55;
+    --sidebar-primary: 0.855 0.187 86;
+    --sidebar-primary-foreground: 0.22 0.03 55;
+    --sidebar-accent: 0.652 0.158 60;
+    --sidebar-accent-foreground: 0.985 0.008 88;
+    --sidebar-border: 0.9 0.02 80;
+    --sidebar-ring: 0.855 0.187 86;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
